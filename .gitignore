@@ -1,0 +1,90 @@
+# ===== Python / Django =====
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# Python 缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Django 迁移备份
+*.sqlite3
+*.sqlite3-journal
+db.sqlite3
+
+# 日志文件
+*.log
+logs/
+
+# Django static files (generated)
+# staticfiles/
+# static/
+
+# Django / Python 环境
+*.egg-info/
+.eggs/
+
+# ===== Node.js / 前端 =====
+# 依赖包目录
+node_modules/
+
+# 前端构建产物
+dist/
+dist-ssr/
+build/
+*.local
+
+# Vite
+.vite/
+*.vite-cache
+
+# ===== 编辑器 / IDE =====
+# JetBrains (PyCharm, WebStorm, IDEA)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+*.code-workspace
+
+# ===== 操作系统 =====
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+
+# ===== 项目特定 =====
+# 用户上传的图片（可选，如需排除请取消注释）
+# media/
+# ershou/media/
+
+# 压缩包文件
+*.zip
+*.tar
+*.tar.gz
+*.rar
+ershou.zip
+
+# 临时文件
+*.tmp
+*.bak
+*.swp
+*.old
